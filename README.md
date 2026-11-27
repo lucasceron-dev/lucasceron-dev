@@ -2,7 +2,7 @@
 
 # Hi, I'm Lucas Ceron 👋
 
-### QA Engineer · Electrical Engineering Student · Full-Stack & AI Developer
+### QA Engineer · Electrical Engineer (M.Sc. Candidate) · Full-Stack & AI Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas%20Ceron-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-ceron/)
 [![Email](https://img.shields.io/badge/Email-lucaspceron1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucaspceron1@gmail.com)
@@ -16,7 +16,7 @@
 
 - 🧪 Currently working in **Quality Assurance (QA)**, focused on test automation, software reliability, and engineering quality.
 - 🚀 Expanding into **Front-end, Back-end, and Full-Stack Development with AI**, building end-to-end applications and intelligent automation workflows.
-- ⚡ **Electrical Engineering** undergraduate — combining engineering fundamentals and physical modeling with modern software development.
+- ⚡ **Electrical Engineer** currently pursuing a **Master's degree (M.Sc.) in Electrical Engineering** — combining engineering fundamentals and physical modeling with modern software development.
 - 🔭 Always looking to collaborate on **Full-Stack, AI automation, QA engineering, and energy/EV simulation** projects.
 
 ---
